@@ -1,0 +1,212 @@
+# Launcher Configuration Guide — Launxher Theme
+# ─────────────────────────────────────────────────────────────────────────────
+# This file documents the recommended launcher settings for each supported
+# launcher to reproduce the Launxher home screen layout.
+#
+# Supported launchers:
+#   • Nova Launcher (com.teslacoilsw.launcher)
+#   • Smart Launcher (ginlemon.flowerpro)
+#   • Lawnchair Launcher (app.lawnchair)
+#   • Niagara Launcher (bitpit.launcher)
+# ─────────────────────────────────────────────────────────────────────────────
+
+launchers:
+
+  nova_launcher:
+    name: Nova Launcher
+    package: com.teslacoilsw.launcher
+    play_store: https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher
+    recommended: true
+    settings:
+      desktop:
+        grid_columns: 5
+        grid_rows: 6
+        icon_size: 56dp
+        icon_labels: true
+        label_font_size: 11sp
+        label_color: auto  # adapts to wallpaper
+        padding_horizontal: 8dp
+        padding_vertical: 8dp
+        scroll_effect: card
+      dock:
+        enabled: true
+        items: 4
+        style: transparent
+        icon_size: 56dp
+        show_labels: false
+        background_opacity: 0
+      app_drawer:
+        style: paged
+        sort: alphabetical
+        background: blur
+        swipe_up_action: open_drawer
+        indicator: dots
+      icons:
+        pack: Launxher
+        adaptive_icons: true
+        normalized_size: true
+        shadow: soft
+        themed_icons: false  # use Launxher pack instead
+      gestures:
+        swipe_up_home: open_app_drawer
+        swipe_down_home: notifications
+        double_tap_home: sleep
+        swipe_up_dock: open_app_drawer
+      folders:
+        style: card
+        background_color: "#FFFFFF"
+        label_position: below
+      transitions:
+        scroll_effect: fade
+        folder_animation: zoom
+    backup_file: nova_backup_launxher.novabackup
+
+  smart_launcher:
+    name: Smart Launcher 6
+    package: ginlemon.flowerpro
+    play_store: https://play.google.com/store/apps/details?id=ginlemon.flowerpro
+    recommended: false
+    settings:
+      desktop:
+        grid_columns: 5
+        grid_rows: 6
+        icon_size: 52dp
+        smart_categories: false
+        show_labels: true
+        padding: 6dp
+      themes:
+        icon_pack: Launxher
+        adaptive_icons: true
+        icon_shadow: subtle
+        themed_background: false
+      blur:
+        wallpaper_blur: light
+        blur_radius: 12
+      gestures:
+        swipe_up: app_drawer
+        pinch: overview
+    backup_file: smart_launcher_backup_launxher.sll6backup
+
+  lawnchair:
+    name: Lawnchair Launcher
+    package: app.lawnchair
+    play_store: https://play.google.com/store/apps/details?id=app.lawnchair
+    recommended: true
+    settings:
+      home_screen:
+        grid_columns: 5
+        grid_rows: 6
+        icon_size: 56dp
+        icon_text_size: 11sp
+        adaptive_icon_size: 108  # percentage
+        icon_pack: Launxher
+      themed_icons:
+        enabled: false  # use explicit Launxher pack
+        fallback_to_pack: true
+      dock:
+        enabled: true
+        items: 4
+        show_labels: false
+      animations:
+        spring_animation: true
+        spring_stiffness: 200
+        spring_damping: 0.75
+      gestures:
+        swipe_up: open_drawer
+        swipe_down: notifications
+      font:
+        body: Inter
+        heading: Inter
+
+  niagara_launcher:
+    name: Niagara Launcher
+    package: bitpit.launcher
+    play_store: https://play.google.com/store/apps/details?id=bitpit.launcher
+    recommended: false
+    notes: >
+      Niagara uses a unique vertical app list layout. Icon pack support
+      is available via Settings → Icon Pack → Launxher. The grid-based
+      settings do not apply to Niagara's layout model.
+    settings:
+      icon_pack: Launxher
+      icon_size: 52dp
+      app_list: alphabetical
+      quick_space: true
+      favorites_count: 5
+      show_notification_dots: true
+      hide_clock: false
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Widget Placement Guide (Nova / Lawnchair)
+# ─────────────────────────────────────────────────────────────────────────────
+widget_layout:
+  page_1_home:
+    - widget: launxher_clock_digital
+      position: row_1  # top of screen
+      size: 4×1
+      span_columns: 4
+      column_offset: 0
+
+    - widget: launxher_weather_card
+      position: row_2_3
+      size: 4×2
+      span_columns: 4
+      column_offset: 0
+
+  page_2_productivity:
+    - widget: launxher_calendar_preview
+      position: row_1_2
+      size: 2×2
+      span_columns: 2
+      column_offset: 0
+
+    - widget: launxher_battery_ring
+      position: row_1
+      size: 1×1
+      span_columns: 1
+      column_offset: 3
+
+    - widget: launxher_quick_notes
+      position: row_3_4
+      size: 2×2
+      span_columns: 2
+      column_offset: 0
+
+  page_3_media:
+    - widget: launxher_music_player
+      position: row_1_2
+      size: 4×2
+      span_columns: 4
+      column_offset: 0
+
+    - widget: launxher_system_status
+      position: row_3
+      size: 4×1
+      span_columns: 4
+      column_offset: 0
+
+    - widget: launxher_step_counter
+      position: row_4
+      size: 2×1
+      span_columns: 2
+      column_offset: 0
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Performance Recommendations
+# ─────────────────────────────────────────────────────────────────────────────
+performance:
+  min_android: 8  # API 26
+  target_android: 14  # API 34
+  battery_optimizations:
+    - Disable wake-on-notification for weather widget; use 30-min refresh
+    - Use system battery saver mode with Lawnchair spring animations disabled
+    - Limit active widgets to 4 per screen page
+    - Set KWGT widget refresh interval to 60 seconds for non-clock widgets
+  memory:
+    - Avoid PNG assets above 1MB; use WebP or VectorDrawable
+    - Cache music widget album art at max 256×256px
+    - Use adaptive icons to benefit from system icon caching
+  loading:
+    - All widget layouts use ConstraintLayout equivalents for flat hierarchy
+    - Icon pack drawables are vector-based for fast scaling
+    - Wallpapers provided as WEBP at 2160×3840 for optimal decode speed

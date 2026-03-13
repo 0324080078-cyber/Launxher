@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  AppFilter.xml — Launxher Icon Pack
+  ──────────────────────────────────────────────────────────────────────────────
+  This file maps Android component names to Launxher drawable resource names.
+  Compatible launchers (Nova, ADW, Smart Launcher, Lawnchair, etc.) read this
+  file to replace stock icons with themed alternatives.
+
+  Format:
+    <item component="ComponentInfo{package/activity}" drawable="icon_name" />
+
+  Icon design guidelines:
+    • Canvas: 512×512 px (exported at 192px for xxxhdpi, scaled for other dpi)
+    • Shape: Squircle (continuous rounded rectangle, ~40% radius)
+    • Style: Flat/semi-flat, single light source from top-left
+    • Shadow: Soft drop shadow, 20% opacity, 4px blur, 2px Y offset
+    • Padding: 10% visual padding inside shape
+-->
+<resources>
+
+    <!-- ── Social & Communication ─────────────────────────────── -->
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}"
+        drawable="ic_whatsapp" />
+    <item component="ComponentInfo{org.telegram.messenger/org.telegram.messenger.DefaultIcon}"
+        drawable="ic_telegram" />
+    <item component="ComponentInfo{com.instagram.android/com.instagram.mainactivity.MainActivity}"
+        drawable="ic_instagram" />
+    <item component="ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity}"
+        drawable="ic_facebook" />
+    <item component="ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}"
+        drawable="ic_twitter" />
+    <item component="ComponentInfo{com.snapchat.android/com.snapchat.android.LandingPageActivity}"
+        drawable="ic_snapchat" />
+    <item component="ComponentInfo{com.discord/com.discord.app.AppActivity$Main}"
+        drawable="ic_discord" />
+    <item component="ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity}"
+        drawable="ic_linkedin" />
+    <item component="ComponentInfo{com.pinterest/com.pinterest.activity.PinterestActivity}"
+        drawable="ic_pinterest" />
+    <item component="ComponentInfo{com.reddit.frontpage/com.reddit.frontpage.StartActivity}"
+        drawable="ic_reddit" />
+    <item component="ComponentInfo{com.tiktok/com.zhiliaoapp.musically.MainTabActivity}"
+        drawable="ic_tiktok" />
+    <item component="ComponentInfo{com.skype.raider/com.skype.raider.Main}"
+        drawable="ic_skype" />
+    <item component="ComponentInfo{com.viber.voip/com.viber.voip.WelcomeActivity}"
+        drawable="ic_viber" />
+    <item component="ComponentInfo{com.microsoft.teams/com.microsoft.skype.teams.Launcher}"
+        drawable="ic_teams" />
+    <item component="ComponentInfo{com.slack/com.Slack.starter.StartActivity}"
+        drawable="ic_slack" />
+
+    <!-- ── Google Apps ────────────────────────────────────────── -->
+    <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}"
+        drawable="ic_gmail" />
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}"
+        drawable="ic_google" />
+    <item component="ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}"
+        drawable="ic_maps" />
+    <item component="ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}"
+        drawable="ic_youtube" />
+    <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}"
+        drawable="ic_photos" />
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity}"
+        drawable="ic_drive" />
+    <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}"
+        drawable="ic_calendar" />
+    <item component="ComponentInfo{com.google.android.keep/com.google.android.keep.activities.BrowseActivity}"
+        drawable="ic_keep" />
+    <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}"
+        drawable="ic_translate" />
+    <item component="ComponentInfo{com.google.android.music/com.android.music.activitymanagement.TopLevelActivity}"
+        drawable="ic_play_music" />
+    <item component="ComponentInfo{com.google.android.apps.podcasts/com.google.android.apps.podcasts.activity.PodcastActivity}"
+        drawable="ic_podcasts" />
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.play.games.ui.destination.main.MainActivity}"
+        drawable="ic_play_games" />
+    <item component="ComponentInfo{com.google.android.gms/.app.settings.GoogleSettingsLink}"
+        drawable="ic_google_settings" />
+    <item component="ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.MainActivity}"
+        drawable="ic_classroom" />
+    <item component="ComponentInfo{com.google.android.apps.meetings/com.google.android.apps.meet.homescreen.HomeScreenActivity}"
+        drawable="ic_meet" />
+
+    <!-- ── Productivity & Office ──────────────────────────────── -->
+    <item component="ComponentInfo{com.microsoft.office.word/com.microsoft.office.apphost.MainActivity}"
+        drawable="ic_word" />
+    <item component="ComponentInfo{com.microsoft.office.excel/com.microsoft.office.apphost.MainActivity}"
+        drawable="ic_excel" />
+    <item component="ComponentInfo{com.microsoft.office.powerpoint/com.microsoft.office.apphost.MainActivity}"
+        drawable="ic_powerpoint" />
+    <item component="ComponentInfo{com.microsoft.office.onenote/com.microsoft.office.onenote.MainActivity}"
+        drawable="ic_onenote" />
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}"
+        drawable="ic_outlook" />
+    <item component="ComponentInfo{com.adobe.reader/com.adobe.reader.AdobeReader}"
+        drawable="ic_adobe_reader" />
+    <item component="ComponentInfo{com.todoist/com.todoist.activity.HomeActivity}"
+        drawable="ic_todoist" />
+    <item component="ComponentInfo{com.notion.id/notion.id.MainActivity}"
+        drawable="ic_notion" />
+    <item component="ComponentInfo{com.evernote/com.evernote.ui.HomeActivity}"
+        drawable="ic_evernote" />
+    <item component="ComponentInfo{com.trello/com.trello.activity.StartupActivity}"
+        drawable="ic_trello" />
+    <item component="ComponentInfo{md.obsidian/md.obsidian.MainActivity}"
+        drawable="ic_obsidian" />
+
+    <!-- ── Music & Streaming ──────────────────────────────────── -->
+    <item component="ComponentInfo{com.spotify.music/com.spotify.music.MainActivity}"
+        drawable="ic_spotify" />
+    <item component="ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity}"
+        drawable="ic_netflix" />
+    <item component="ComponentInfo{com.amazon.avod.thirdpartyclient/com.amazon.avod.thirdpartyclient.MainActivity}"
+        drawable="ic_prime_video" />
+    <item component="ComponentInfo{com.disney.disneyplus/com.bamtechmedia.dominguez.main.MainActivity}"
+        drawable="ic_disney_plus" />
+    <item component="ComponentInfo{com.apple.android.music/com.apple.android.music.MainActivity}"
+        drawable="ic_apple_music" />
+    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.main.MainActivity}"
+        drawable="ic_soundcloud" />
+    <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.app.launcher.LauncherActivity}"
+        drawable="ic_twitch" />
+    <item component="ComponentInfo{com.plexapp.android/com.plexapp.plex.activities.SplashActivity}"
+        drawable="ic_plex" />
+    <item component="ComponentInfo{com.hbo.hbonow/com.hbo.hbonow.MainActivity}"
+        drawable="ic_hbo" />
+
+    <!-- ── Utilities ──────────────────────────────────────────── -->
+    <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}"
+        drawable="ic_settings" />
+    <item component="ComponentInfo{com.android.camera2/com.android.camera.CameraActivity}"
+        drawable="ic_camera" />
+    <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}"
+        drawable="ic_calculator" />
+    <item component="ComponentInfo{com.android.calendar/com.android.calendar.AllInOneActivity}"
+        drawable="ic_calendar" />
+    <item component="ComponentInfo{com.android.dialer/com.android.dialer.main.impl.MainActivity}"
+        drawable="ic_phone" />
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}"
+        drawable="ic_contacts" />
+    <item component="ComponentInfo{com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity}"
+        drawable="ic_messages" />
+    <item component="ComponentInfo{com.android.browser/com.android.browser.BrowserActivity}"
+        drawable="ic_browser" />
+    <item component="ComponentInfo{com.android.gallery3d/com.android.gallery3d.app.GalleryActivity}"
+        drawable="ic_gallery" />
+    <item component="ComponentInfo{com.android.email/com.android.email.activity.Welcome}"
+        drawable="ic_email" />
+    <item component="ComponentInfo{com.android.music/com.android.music.MusicBrowserActivity}"
+        drawable="ic_music" />
+    <item component="ComponentInfo{com.android.clock/com.android.deskclock.DeskClock}"
+        drawable="ic_clock" />
+    <item component="ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}"
+        drawable="ic_play_store" />
+    <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}"
+        drawable="ic_chrome" />
+    <item component="ComponentInfo{com.android.filemanager/com.android.filemanager.FileManagerActivity}"
+        drawable="ic_files" />
+    <item component="ComponentInfo{com.samsung.android.calendar/com.android.calendar.AllInOneActivity}"
+        drawable="ic_calendar" />
+
+    <!-- ── Finance ────────────────────────────────────────────── -->
+    <item component="ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.StartupActivity}"
+        drawable="ic_paypal" />
+    <item component="ComponentInfo{com.venmo/com.venmo.controller.SetupCheckActivity}"
+        drawable="ic_venmo" />
+    <item component="ComponentInfo{com.robinhood.android/com.robinhood.android.ui.launch.LaunchActivity}"
+        drawable="ic_robinhood" />
+    <item component="ComponentInfo{com.coinbase.android/com.coinbase.android.ui.start.StartActivity}"
+        drawable="ic_coinbase" />
+
+    <!-- ── Health & Fitness ───────────────────────────────────── -->
+    <item component="ComponentInfo{com.google.android.apps.fitness/com.google.android.apps.fitness.FitActivity}"
+        drawable="ic_google_fit" />
+    <item component="ComponentInfo{com.nike.plusgps/com.nike.plusgps.MainNikeActivity}"
+        drawable="ic_nike_run" />
+    <item component="ComponentInfo{com.strava/com.strava.ui.welcome.WelcomeActivity}"
+        drawable="ic_strava" />
+    <item component="ComponentInfo{com.myfitnesspal.android/com.myfitnesspal.android.ui.activity.SplashActivity}"
+        drawable="ic_myfitnesspal" />
+
+    <!-- ── Travel & Navigation ───────────────────────────────── -->
+    <item component="ComponentInfo{com.ubercab/com.ubercab.UberActivity}"
+        drawable="ic_uber" />
+    <item component="ComponentInfo{com.lyft.android/com.lyft.android.activities.DispatchActivity}"
+        drawable="ic_lyft" />
+    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.MainActivity}"
+        drawable="ic_airbnb" />
+    <item component="ComponentInfo{com.booking/com.booking.ui.activities.MainActivity}"
+        drawable="ic_booking" />
+
+    <!-- ── Shopping ───────────────────────────────────────────── -->
+    <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.android.shopping.ShoppingActivity}"
+        drawable="ic_amazon" />
+    <item component="ComponentInfo{com.ebay.mobile/com.ebay.mobile.activities.SplashActivity}"
+        drawable="ic_ebay" />
+    <item component="ComponentInfo{com.etsy.android/com.etsy.android.ui.HomeActivity}"
+        drawable="ic_etsy" />
+
+    <!-- ── Developer Tools ───────────────────────────────────── -->
+    <item component="ComponentInfo{com.github.android/com.github.android.MainActivity}"
+        drawable="ic_github" />
+    <item component="ComponentInfo{com.stackoverflow/com.stackoverflow.android.activities.MainActivity}"
+        drawable="ic_stackoverflow" />
+
+</resources>

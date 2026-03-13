@@ -1,0 +1,200 @@
+# KWGT Widget Collection — Launxher Theme
+# ─────────────────────────────────────────────────────────────────────────────
+# This directory contains KWGT preset files (.kwgt) for the Launxher theme.
+# Each preset is a JSON-based KWGT configuration that defines the widget's
+# visual layout, formula bindings, fonts, and color themes.
+#
+# Installation:
+#   1. Install KWGT from the Play Store
+#   2. Copy .kwgt files to /sdcard/KWGT/Komponents/
+#   3. Long-press home screen → Widgets → KWGT Custom Widget
+#   4. Place widget → tap → "Folder" icon → select preset
+#
+# ─────────────────────────────────────────────────────────────────────────────
+
+widgets:
+  - id: clock_digital
+    file: launxher_clock_digital.kwgt
+    name: Digital Clock
+    size: 4×1 (wide)
+    description: >
+      Large time display with AM/PM indicator, date, and day of week.
+      Supports both 12h and 24h formats via KWGT globals.
+    formula_bindings:
+      time: $df(h:mm)$
+      ampm: $df(a)$
+      date: $df(EEE, MMM d)$
+    style:
+      font_family: Inter
+      font_weight: bold
+      time_size: 48sp
+      date_size: 14sp
+      color_light: "#1E293B"
+      color_dark: "#F1F5F9"
+    accent_responsive: true
+
+  - id: battery_ring
+    file: launxher_battery_ring.kwgt
+    name: Battery Ring
+    size: 1×1 (small)
+    description: >
+      Circular arc showing battery percentage. Arc color shifts from
+      green (>50%) to amber (20–50%) to red (<20%).
+    formula_bindings:
+      level: $bi(level)$
+      status: $bi(status)$
+      arc_sweep: $bi(level) * 3.6$
+    style:
+      ring_width: 8dp
+      size: 72dp
+      color_full: "#10B981"
+      color_medium: "#F59E0B"
+      color_low: "#EF4444"
+    accent_responsive: false
+
+  - id: music_player
+    file: launxher_music_player.kwgt
+    name: Music Player
+    size: 4×2 (extra large)
+    description: >
+      Full-featured music controller with blurred album art background,
+      track title, artist, progress bar, and prev/play/next controls.
+    formula_bindings:
+      track: $mi(title)$
+      artist: $mi(artist)$
+      album: $mi(album)$
+      position: $mi(position)$
+      duration: $mi(length)$
+      is_playing: $mi(state)$
+      cover: $mi(cover)$
+    style:
+      background: blurred_cover
+      blur_radius: 24dp
+      overlay_opacity: 0.55
+      controls_color: "#FFFFFF"
+      progress_color: "#FFFFFF"
+    accent_responsive: false
+
+  - id: calendar_preview
+    file: launxher_calendar_preview.kwgt
+    name: Calendar Preview
+    size: 2×2 (large)
+    description: >
+      Monthly grid calendar with today highlight, event count dots,
+      and a next-event summary row at the bottom.
+    formula_bindings:
+      month: $df(MMMM yyyy)$
+      today: $df(d)$
+      events: $ci(title, 0)$
+      event_time: $ci(begin, 0)$
+    style:
+      today_highlight_color: "#6366F1"
+      grid_text_size: 12sp
+      header_size: 14sp
+      event_dot_color: "#F43F5E"
+    accent_responsive: true
+
+  - id: weather_card
+    file: launxher_weather_card.kwgt
+    name: Weather Card
+    size: 4×2 (extra large)
+    description: >
+      Current temperature, weather condition icon, feels-like, humidity,
+      UV index, and 3-day mini forecast row.
+    formula_bindings:
+      temp: $wf(temp)$
+      condition: $wf(condition)$
+      feels_like: $wf(feelslike)$
+      humidity: $wf(humidity)$
+      high: $wf(high)$
+      low: $wf(low)$
+      sunrise: $wf(sunrise)$
+      sunset: $wf(sunset)$
+    style:
+      background_gradient: dynamic  # warm for sunny, cool for cloudy
+      icon_set: outlined_white
+      temp_size: 56sp
+      condition_size: 16sp
+    accent_responsive: false
+
+  - id: system_status
+    file: launxher_system_status.kwgt
+    name: System Status Bar
+    size: 4×1 (wide)
+    description: >
+      Compact horizontal status row: Wi-Fi signal, Bluetooth, volume
+      level, ringer mode, and battery percentage. Tap-actions open
+      quick settings panels.
+    formula_bindings:
+      wifi_strength: $ni(wifistrength)$
+      bt_state: $bi(btstate)$
+      volume: $mi(volume)$
+      ringer: $si(ringermode)$
+      battery: $bi(level)$
+    style:
+      icon_size: 20sp
+      spacing: 16dp
+      inactive_alpha: 0.4
+      active_color: "#6366F1"
+    accent_responsive: true
+
+  - id: quick_notes
+    file: launxher_quick_notes.kwgt
+    name: Quick Notes
+    size: 2×2 (large)
+    description: >
+      Sticky-note style widget. Tap to edit note text via KWGT globals.
+      Customizable background color from 8 palette options.
+    formula_bindings:
+      note_text: $gv(note_text)$
+      bg_color: $gv(note_color)$
+    style:
+      border_radius: 20dp
+      padding: 16dp
+      font_size: 14sp
+      line_height: 1.6
+    accent_responsive: false
+
+  - id: step_counter
+    file: launxher_step_counter.kwgt
+    name: Step Counter
+    size: 2×1 (medium)
+    description: >
+      Horizontal step progress widget. Shows steps taken, goal remaining,
+      animated progress bar, and estimated calories burned.
+    formula_bindings:
+      steps: $si(steps)$
+      goal: $gv(step_goal, 10000)$
+      calories: $si(steps) * 0.04$
+    style:
+      progress_color: "#F43F5E"
+      text_size: 20sp
+      label_size: 11sp
+      bar_height: 6dp
+    accent_responsive: true
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Global Variables (shared across all widgets)
+# ─────────────────────────────────────────────────────────────────────────────
+globals:
+  - name: accent_color
+    default: "#6366F1"
+    description: Primary accent color used in accent_responsive widgets
+
+  - name: time_format
+    default: "12h"
+    options: ["12h", "24h"]
+    description: Clock display format
+
+  - name: step_goal
+    default: 10000
+    description: Daily step goal for step counter widget
+
+  - name: note_text
+    default: "Tap to edit your note..."
+    description: Text displayed in the Quick Notes widget
+
+  - name: note_color
+    default: "#FEF9C3"
+    options: ["#FEF9C3", "#DCFCE7", "#DBEAFE", "#FCE7F3", "#F3E8FF", "#FFF7ED", "#F1F5F9", "#1F2937"]
+    description: Background color for Quick Notes widget

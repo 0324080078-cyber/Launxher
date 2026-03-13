@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  drawable.xml — Icon Pack Drawable Catalog
+  ──────────────────────────────────────────────────────────────────────────────
+  References all vector drawables in the icon pack. Used by some launchers
+  to enumerate available icons without scanning all resources.
+-->
+<resources>
+    <version>1</version>
+
+    <category title="Social &amp; Communication">
+        <item drawable="ic_whatsapp" />
+        <item drawable="ic_telegram" />
+        <item drawable="ic_instagram" />
+        <item drawable="ic_facebook" />
+        <item drawable="ic_twitter" />
+        <item drawable="ic_snapchat" />
+        <item drawable="ic_discord" />
+        <item drawable="ic_linkedin" />
+        <item drawable="ic_pinterest" />
+        <item drawable="ic_reddit" />
+        <item drawable="ic_tiktok" />
+        <item drawable="ic_skype" />
+        <item drawable="ic_viber" />
+        <item drawable="ic_teams" />
+        <item drawable="ic_slack" />
+    </category>
+
+    <category title="Google Apps">
+        <item drawable="ic_gmail" />
+        <item drawable="ic_google" />
+        <item drawable="ic_maps" />
+        <item drawable="ic_youtube" />
+        <item drawable="ic_photos" />
+        <item drawable="ic_drive" />
+        <item drawable="ic_calendar" />
+        <item drawable="ic_keep" />
+        <item drawable="ic_translate" />
+        <item drawable="ic_play_music" />
+        <item drawable="ic_podcasts" />
+        <item drawable="ic_play_games" />
+        <item drawable="ic_google_settings" />
+        <item drawable="ic_classroom" />
+        <item drawable="ic_meet" />
+    </category>
+
+    <category title="Productivity">
+        <item drawable="ic_word" />
+        <item drawable="ic_excel" />
+        <item drawable="ic_powerpoint" />
+        <item drawable="ic_onenote" />
+        <item drawable="ic_outlook" />
+        <item drawable="ic_adobe_reader" />
+        <item drawable="ic_todoist" />
+        <item drawable="ic_notion" />
+        <item drawable="ic_evernote" />
+        <item drawable="ic_trello" />
+        <item drawable="ic_obsidian" />
+    </category>
+
+    <category title="Entertainment">
+        <item drawable="ic_spotify" />
+        <item drawable="ic_netflix" />
+        <item drawable="ic_prime_video" />
+        <item drawable="ic_disney_plus" />
+        <item drawable="ic_apple_music" />
+        <item drawable="ic_soundcloud" />
+        <item drawable="ic_twitch" />
+        <item drawable="ic_plex" />
+        <item drawable="ic_hbo" />
+    </category>
+
+    <category title="Utilities">
+        <item drawable="ic_settings" />
+        <item drawable="ic_camera" />
+        <item drawable="ic_calculator" />
+        <item drawable="ic_phone" />
+        <item drawable="ic_contacts" />
+        <item drawable="ic_messages" />
+        <item drawable="ic_browser" />
+        <item drawable="ic_gallery" />
+        <item drawable="ic_email" />
+        <item drawable="ic_music" />
+        <item drawable="ic_clock" />
+        <item drawable="ic_play_store" />
+        <item drawable="ic_chrome" />
+        <item drawable="ic_files" />
+    </category>
+
+    <category title="Finance">
+        <item drawable="ic_paypal" />
+        <item drawable="ic_venmo" />
+        <item drawable="ic_robinhood" />
+        <item drawable="ic_coinbase" />
+    </category>
+
+    <category title="Health &amp; Fitness">
+        <item drawable="ic_google_fit" />
+        <item drawable="ic_nike_run" />
+        <item drawable="ic_strava" />
+        <item drawable="ic_myfitnesspal" />
+    </category>
+
+    <category title="Travel">
+        <item drawable="ic_uber" />
+        <item drawable="ic_lyft" />
+        <item drawable="ic_airbnb" />
+        <item drawable="ic_booking" />
+    </category>
+
+    <category title="Shopping">
+        <item drawable="ic_amazon" />
+        <item drawable="ic_ebay" />
+        <item drawable="ic_etsy" />
+    </category>
+
+    <category title="Developer">
+        <item drawable="ic_github" />
+        <item drawable="ic_stackoverflow" />
+    </category>
+</resources>

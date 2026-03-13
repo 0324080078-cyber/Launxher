@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  IconPack.xml — Launxher Icon Pack Metadata
+  ──────────────────────────────────────────────────────────────────────────────
+  Declares all drawable names available in the pack. Used by pickers and
+  theme engines that support ADW-style icon packs.
+-->
+<resources>
+    <iconpack>
+        <!-- Social & Communication -->
+        <item>ic_whatsapp</item>
+        <item>ic_telegram</item>
+        <item>ic_instagram</item>
+        <item>ic_facebook</item>
+        <item>ic_twitter</item>
+        <item>ic_snapchat</item>
+        <item>ic_discord</item>
+        <item>ic_linkedin</item>
+        <item>ic_pinterest</item>
+        <item>ic_reddit</item>
+        <item>ic_tiktok</item>
+        <item>ic_skype</item>
+        <item>ic_viber</item>
+        <item>ic_teams</item>
+        <item>ic_slack</item>
+
+        <!-- Google Apps -->
+        <item>ic_gmail</item>
+        <item>ic_google</item>
+        <item>ic_maps</item>
+        <item>ic_youtube</item>
+        <item>ic_photos</item>
+        <item>ic_drive</item>
+        <item>ic_calendar</item>
+        <item>ic_keep</item>
+        <item>ic_translate</item>
+        <item>ic_play_music</item>
+        <item>ic_podcasts</item>
+        <item>ic_play_games</item>
+        <item>ic_google_settings</item>
+        <item>ic_classroom</item>
+        <item>ic_meet</item>
+
+        <!-- Productivity & Office -->
+        <item>ic_word</item>
+        <item>ic_excel</item>
+        <item>ic_powerpoint</item>
+        <item>ic_onenote</item>
+        <item>ic_outlook</item>
+        <item>ic_adobe_reader</item>
+        <item>ic_todoist</item>
+        <item>ic_notion</item>
+        <item>ic_evernote</item>
+        <item>ic_trello</item>
+        <item>ic_obsidian</item>
+
+        <!-- Music & Streaming -->
+        <item>ic_spotify</item>
+        <item>ic_netflix</item>
+        <item>ic_prime_video</item>
+        <item>ic_disney_plus</item>
+        <item>ic_apple_music</item>
+        <item>ic_soundcloud</item>
+        <item>ic_twitch</item>
+        <item>ic_plex</item>
+        <item>ic_hbo</item>
+
+        <!-- Utilities -->
+        <item>ic_settings</item>
+        <item>ic_camera</item>
+        <item>ic_calculator</item>
+        <item>ic_phone</item>
+        <item>ic_contacts</item>
+        <item>ic_messages</item>
+        <item>ic_browser</item>
+        <item>ic_gallery</item>
+        <item>ic_email</item>
+        <item>ic_music</item>
+        <item>ic_clock</item>
+        <item>ic_play_store</item>
+        <item>ic_chrome</item>
+        <item>ic_files</item>
+
+        <!-- Finance -->
+        <item>ic_paypal</item>
+        <item>ic_venmo</item>
+        <item>ic_robinhood</item>
+        <item>ic_coinbase</item>
+
+        <!-- Health & Fitness -->
+        <item>ic_google_fit</item>
+        <item>ic_nike_run</item>
+        <item>ic_strava</item>
+        <item>ic_myfitnesspal</item>
+
+        <!-- Travel & Navigation -->
+        <item>ic_uber</item>
+        <item>ic_lyft</item>
+        <item>ic_airbnb</item>
+        <item>ic_booking</item>
+
+        <!-- Shopping -->
+        <item>ic_amazon</item>
+        <item>ic_ebay</item>
+        <item>ic_etsy</item>
+
+        <!-- Developer Tools -->
+        <item>ic_github</item>
+        <item>ic_stackoverflow</item>
+    </iconpack>
+</resources>
